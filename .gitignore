@@ -1,0 +1,34 @@
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build output
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+
+# NuGet
+packages/
+*.nupkg
+
+# Test output
+TestResults/
+
+# Visual Studio profiler and temporary files
+*.psess
+*.vsp
+*.vspx
+*.cache
+*.log
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Environment/config secrets
+.env
+.env.*
